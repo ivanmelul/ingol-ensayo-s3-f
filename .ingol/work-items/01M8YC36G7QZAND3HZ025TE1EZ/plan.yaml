@@ -1,0 +1,14 @@
+schema_version: "1"
+work_item: 01M8YC36G7QZAND3HZ025TE1EZ
+status: approved
+next_gate: integrate
+owner: "Ivo Melul"
+executor: "criterio"
+branch: "beta-client"
+area: "beta"
+steps:
+  - implement
+evaluations:
+  - criterion: AC01
+    method: deterministic
+    control: "The project's CI passes on the pull request."
