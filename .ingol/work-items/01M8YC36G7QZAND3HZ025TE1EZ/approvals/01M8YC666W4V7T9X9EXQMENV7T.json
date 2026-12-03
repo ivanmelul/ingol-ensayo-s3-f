@@ -1,0 +1,10 @@
+{
+  "approved_utc": "2026-12-03T16:35:48Z",
+  "approver": "Ivan Melul",
+  "authority": "security_review",
+  "contract_digest": "8196fd270c5caf549d3904baef2fb0d72918528cdafeef733ced3fe33e53f1a8",
+  "decision_ref": "PR-3",
+  "id": "01M8YC666W4V7T9X9EXQMENV7T",
+  "schema_version": "1",
+  "work_item": "01M8YC36G7QZAND3HZ025TE1EZ"
+}
